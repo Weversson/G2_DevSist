@@ -48,8 +48,8 @@ O trecho sem conferência documentada começa após o refinamento do prompt. A e
 
 | Prompt | Data | Modelo | Resposta gerada |
 |---|---|---|---|
-| [Primeiro prompt](#primeiro-prompt) | 04/12/2026 | Não registrado | [Especificação de recuperação de acesso com Clerk](./RF-27_recuperacao_de_acesso_Clerk.md) |
-| [Segundo prompt](#segundo-prompt) | 04/12/2026 | Não registrado | Orientações para adaptar o RF-27 ao +Alunos, discutidas nas questões 2 e 3. |
+| [Primeiro prompt](#primeiro-prompt) | 04/12/2026 | GPT-6.2-Astra | [Especificação de recuperação de acesso com Clerk](./RF-27_recuperacao_de_acesso_Clerk.md) |
+| [Segundo prompt](#segundo-prompt) | 04/12/2026 | GPT-6.2-Astra | Orientações para adaptar o RF-27 ao +Alunos, discutidas nas questões 2 e 3. |
 
 ### Primeiro prompt
 
@@ -126,7 +126,7 @@ A descrição integral das 22 decisões, 15 regras funcionais, 10 requisitos nã
 ## E3. Prompts usados na implementação
 
 - Documento publicado para orientar a implementação: [RF-27_recuperacao_de_acesso_Clerk.md](./RF-27_recuperacao_de_acesso_Clerk.md).
-- Data: 04/12/2026. Modelo: não registrado.
+- Data: 04/12/2026. Modelo: GPT-6.2-Astra.
 - Objetivo: implementar recuperação, auditoria administrativa e testes na arquitetura existente.
 - Situação: prompt elaborado; execução, prompts com falha, alterações de código e resultados de testes não comprovados.
 
